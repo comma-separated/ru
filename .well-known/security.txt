@@ -1,0 +1,4 @@
+Contact: mailto:security@comma-separated.com
+Preferred-Languages: en, ru
+Canonical: https://comma-separated.ru/.well-known/security.txt
+Policy: https://comma-separated.ru/security-policy.md
